@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod_clean_architecture/core/constants/app_constants.dart';
 import 'package:flutter_riverpod_clean_architecture/core/providers/localization_providers.dart';
 import 'package:flutter_riverpod_clean_architecture/core/router/locale_aware_router.dart';
-import 'package:flutter_riverpod_clean_architecture/examples/localization_assets_demo.dart';
 import 'package:flutter_riverpod_clean_architecture/features/auth/presentation/screens/login_screen.dart';
 import 'package:flutter_riverpod_clean_architecture/features/auth/presentation/screens/register_screen.dart';
 import 'package:flutter_riverpod_clean_architecture/features/home/presentation/screens/home_screen.dart';
@@ -89,13 +88,6 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: AppConstants.languageSettingsRoute,
         name: 'language_settings',
         builder: (context, state) => const LanguageSettingsScreen(),
-      ),
-
-      // Localization Assets Demo route
-      GoRoute(
-        path: AppConstants.localizationAssetsDemoRoute,
-        name: 'localization_assets_demo',
-        builder: (context, state) => const LocalizationAssetsDemo(),
       ),
 
       // Chat route
